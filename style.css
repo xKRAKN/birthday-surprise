@@ -285,3 +285,34 @@ input[type="file"] {
   }
 
 }
+
+/* CLICKABLE NAMES */
+
+.name {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 1px solid #e8cbd1;
+  border-radius: 99px;
+  background: #ffffffa8;
+  font-size: 1.05rem;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.name:hover {
+  background: var(--pink);
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* SMOOTH SCROLLING */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.photo-card {
+  scroll-margin-top: 30px;
+}
