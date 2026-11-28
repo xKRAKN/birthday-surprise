@@ -4,111 +4,166 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy 24th Birthday to our twinnies, Louie Dianne & Louie Denise ♡</title>
+
+  <title>Happy 24th Birthday, Louie Dianne & Louie Denise ♡</title>
+
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
+  <!-- DECORATIVE SPARKLES -->
   <div class="sparkle s1">✦</div>
   <div class="sparkle s2">✧</div>
-  <div class="sparkle s3">✦</div>
-  <div class="sparkle s4">✧</div>
+  <div class="sparkle s3">♡</div>
+  <div class="sparkle s4">✦</div>
+  <div class="sparkle s5">✧</div>
 
   <main>
 
-    <div class="eyebrow">A little celebration, made with love</div>
+    <!-- BIRTHDAY INTRODUCTION -->
+    <header class="hero">
+      <p class="eyebrow">A special celebration ♡</p>
 
-    <h1>
-      Happy 24th Birthday,<br>
-      <span>Louie Dianne & Louie Denise!</span>
-    </h1>
+      <h1>Happy 24th Birthday!</h1>
 
-    <p class="intro">
-  Two amazing cousins, one special celebration! Here's a little space filled with fun memories, shared laughter, and all the love you both deserve. May your birthdays be as wonderful as the memories we've made together. ♡
-</p>
+      <h2 class="birthday-names">
+        Louie Dianne & Louie Denise
+      </h2>
 
-    <div class="names">
-        <a href="#louie-dianne" class="name">
-    ♡ Louie Dianne
-  </a>
+      <div class="divider">♡ ✦ ♡</div>
 
-      <a href="#louie-denise" class="name">
-    ♡ Louie Denise
-  </a>
-    </div>
+      <p class="intro">
+        Two amazing cousins, one special celebration!
+        Here's a little space filled with fun memories,
+        shared laughter, and all the love you both deserve.
+        May your birthdays be as wonderful as the memories
+        we've made together. ♡
+      </p>
 
-    <section>
+      <div class="names">
+        <a href="#louie-dianne" class="name">♡ Louie Dianne</a>
+        <a href="#louie-denise" class="name">♡ Louie Denise</a>
+      </div>
+    </header>
 
-      <h2 class="section-title">A little gallery of memories</h2>
+
+    <!-- PHOTO GALLERY -->
+    <section class="gallery-section">
+
+      <h2>A little gallery of memories</h2>
 
       <p class="gallery-intro">
-  Five pictures, countless memories. From silly moments to happy smiles, these photos capture some of the special memories we share as cousins. Here's to making many more together! ♡
-</p>
+        Five pictures, countless memories. From silly moments
+        to happy smiles, these photos capture some of the
+        special memories we share as cousins. Here's to
+        making many more together! ♡
+      </p>
 
-      <div class="gallery" id="gallery">
+      <div class="gallery">
 
-        <!-- TOP ROW: 2 PICTURES -->
-
-        <div class="photo-card" id="louie-denise" style="--tilt:2deg">
-  <img src="images/LouieDenise.jpg" alt="Louie Denise">
-  <div class="caption">Louie Denise ♡</div>
-</div>
-
-        <div class="photo-card" style="--tilt:1.5deg">
-          <img src="images/Din.jpg" alt="Manang Din and the twins">
-          <div class="caption">Manang Din and the twins ♡</div>
+        <div class="photo-card">
+          <img src="images/Ginnen.jpg" alt="Ginnen memory">
+          <div class="caption">Ginnen ♡</div>
         </div>
 
-        <!-- MIDDLE ROW: 1 PICTURE -->
+        <div class="photo-card">
+          <img src="images/Din.jpg" alt="Din memory">
+          <div class="caption">Din ♡</div>
+        </div>
 
-        <div class="photo-card" style="--tilt:-2deg">
-          <img src="images/CuziesPic.jpg" alt="Photobooth">
+        <div class="photo-card">
+          <img src="images/CuziesPic.jpg" alt="Cousins together">
           <div class="caption">Cuzies Pic ♡</div>
         </div>
 
-        <!-- BOTTOM ROW: 2 PICTURES -->
-
-        <div class="photo-card" style="--tilt:2deg">
-          <img src="images/Ginnen.jpg" alt="Manang Gin and the twins">
-          <div class="caption">Manang Gin with Alas and Dos ♡</div>
+        <div class="photo-card" id="louie-denise">
+          <img src="images/LouieDenise.jpg" alt="Louie Denise">
+          <div class="caption">Louie Denise ♡</div>
         </div>
 
-        <div class="photo-card" id="louie-dianne" style="--tilt:-1.5deg">
-  <img src="images/LouieDianne.jpg" alt="Louie Dianne">
-  <div class="caption">Louie Dianne ♡</div>
-</div>
-      </div>
-
-      <!-- <div class="add-area">
-
-        <label class="upload-label" for="photoUpload">
-          ＋ Add your photos
-        </label>
-
-        <input
-          id="photoUpload"
-          type="file"
-          accept="image/*"
-          multiple
-        >
-
-        <div class="hint">
-          Choose pictures from your phone or computer.
-          Uploaded previews are visible only in your browser.
-        </div> -->
+        <div class="photo-card" id="louie-dianne">
+          <img src="images/LouieDianne.jpg" alt="Louie Dianne">
+          <div class="caption">Louie Dianne ♡</div>
+        </div>
 
       </div>
+    </section>
+
+
+    <!-- SURPRISE LETTER -->
+    <section class="letter-section">
+
+      <p class="eyebrow">A little something from the heart</p>
+
+      <h2>A Little Surprise for You ♡</h2>
+
+      <p class="letter-subtitle">
+        We have something special waiting for you...
+      </p>
+
+      <div class="surprise-envelope" id="surpriseEnvelope">
+
+        <div class="surprise-letter">
+          <div class="letter-content">
+
+            <div class="letter-decoration">♡ ✦ ♡</div>
+
+            <h3>Happy Birthday, You Two!</h3>
+
+            <p>
+              Happy birthday to the original Alas and Dos! 🤣❤️
+              May your day be filled with so much love, laughter,
+              happiness, and endless blessings. May this new
+              chapter bring you more beautiful memories, good
+              health, and everything your heart desires.
+            </p>
+
+            <p>
+              I miss you guys so much, and I truly hope we get
+              to be together soon so I can share and experience
+              life here with you. Until then, sending lots of
+              love and warm hugs from Canada 🇨🇦
+            </p>
+
+            <p class="letter-signature">
+              Love lots from Alas and Dos 🥂🎂❤️
+            </p>
+
+          </div>
+        </div>
+
+        <div class="surprise-envelope-back"></div>
+        <div class="surprise-envelope-front"></div>
+        <div class="surprise-envelope-flap"></div>
+
+        <div class="envelope-seal">♥</div>
+
+      </div>
+
+      <p class="surprise-hint" id="surpriseHint">
+        💌 You have a little surprise waiting for you!
+      </p>
+
+      <button
+        class="surprise-button"
+        id="surpriseButton"
+        type="button"
+        aria-expanded="false">
+        Tap to reveal your surprise ♡
+      </button>
 
     </section>
 
-    <div class="footer">
-      MADE ESPECIALLY FOR YOUR SPECIAL DAY · ♡
-    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Made with love for our favorite cousins ♡</p>
+      <p class="footer-small">Alas and Dos 🇨🇦</p>
+    </footer>
 
   </main>
-
-  <script src="script.js"></script>
 
 </body>
 </html>
